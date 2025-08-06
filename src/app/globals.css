@@ -1,22 +1,27 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --rose-poudre: #F8D7DA;
+  --vert-sauge: #C1D3C0;
+  --bleu-ciel: #D1E4F3;
+  --peche: #FFDAB9;
+  --blanc-casse: #F8F9FA;
+  --gris-perle: #6C757D;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+body {
+  color: var(--gris-perle);
+  background-color: var(--blanc-casse);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Georgia', serif;
+}
+
+a {
+  transition: all 0.3s ease;
 }
 
 body {
