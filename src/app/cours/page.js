@@ -14,7 +14,7 @@ export default function CoursPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-gris-perle mb-6">Nos Cours de Danse</h1>
           <p className="text-xl text-gris-perle max-w-3xl mx-auto">
-            Préparez la danse de votre mariage avec nos cours adaptés à tous les niveaux et à tous les styles. Que vous soyez débutants ou danseurs confirmés, nous vous accompagnons pour créer un moment magique.
+            Préparez la danse de votre mariages avec nos cours adaptés à tous les niveaux et à tous les styles. Que vous soyez débutants ou danseurs confirmés, nous vous accompagnons pour créer un moment magique.
           </p>
         </div>
       </section>
