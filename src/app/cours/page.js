@@ -39,13 +39,13 @@ export default function CoursPage() {
             <div className="md:w-1/2">
               <h3 className="text-2xl font-bold text-gris-perle mb-4">Cours particuliers</h3>
               <p className="text-gris-perle mb-4">
-                Nos cours particuliers sont parfaits pour les couples qui souhaitent une attention personnalisée et un apprentissage adapté à leur rythme. Vous bénéficiez de l'expertise de nos professeurs qui vous guideront pas à pas dans l'apprentissage de votre danse.
+                Nos cours particuliers sont parfaits pour les couples qui souhaitent une attention personnalisée et un apprentissage adapté à leur rythme. Vous bénéficiez de l&apos;expertise de nos professeurs qui vous guideront pas à pas dans l&apos;apprentissage de votre danse.
               </p>
               <ul className="list-disc list-inside text-gris-perle mb-6 space-y-2">
                 <li>Cours sur mesure adaptés à votre niveau</li>
                 <li>Choix de la musique et du style de danse</li>
                 <li>Horaires flexibles selon vos disponibilités</li>
-                <li>Suivi personnalisé jusqu'au jour J</li>
+                <li>Suivi personnalisé jusqu&apos;au jour J</li>
               </ul>
               <div className="bg-peche p-4 rounded-lg mb-6">
                 <p className="font-semibold text-gris-perle">Tarifs :</p>
@@ -77,13 +77,13 @@ export default function CoursPage() {
             <div className="md:w-1/2">
               <h3 className="text-2xl font-bold text-gris-perle mb-4">Cours en groupe</h3>
               <p className="text-gris-perle mb-4">
-                Rejoignez nos cours en groupe pour apprendre à danser dans une ambiance conviviale et détendue. Idéal pour les couples qui souhaitent partager cette expérience avec d'autres futurs mariés et bénéficier d'une émulation collective.
+                Rejoignez nos cours en groupe pour apprendre à danser dans une ambiance conviviale et détendue. Idéal pour les couples qui souhaitent partager cette expérience avec d&apos;autres futurs mariés et bénéficier d&apos;une émulation collective.
               </p>
               <ul className="list-disc list-inside text-gris-perle mb-6 space-y-2">
                 <li>Groupes de 4 à 6 couples maximum</li>
                 <li>Apprentissage des bases de plusieurs danses</li>
                 <li>Ambiance conviviale et décontractée</li>
-                <li>Échange d'expériences avec d'autres futurs mariés</li>
+                <li>Échange d&apos;expériences avec d&apos;autres futurs mariés</li>
               </ul>
               <div className="bg-peche p-4 rounded-lg mb-6">
                 <p className="font-semibold text-gris-perle">Tarifs :</p>
@@ -115,13 +115,13 @@ export default function CoursPage() {
             <div className="md:w-1/2">
               <h3 className="text-2xl font-bold text-gris-perle mb-4">Chorégraphie personnalisée</h3>
               <p className="text-gris-perle mb-4">
-                Créez une chorégraphie unique qui vous ressemble pour votre première danse. Nos professeurs vous accompagnent dans la création d'une danse sur mesure, adaptée à votre musique préférée et à votre niveau.
+                Créez une chorégraphie unique qui vous ressemble pour votre première danse. Nos professeurs vous accompagnent dans la création d&apos;une danse sur mesure, adaptée à votre musique préférée et à votre niveau.
               </p>
               <ul className="list-disc list-inside text-gris-perle mb-6 space-y-2">
-                <li>Création d'une chorégraphie sur la musique de votre choix</li>
+                <li>Création d&apos;une chorégraphie sur la musique de votre choix</li>
                 <li>Adaptation aux capacités et au style du couple</li>
                 <li>Enregistrement vidéo de la chorégraphie finale</li>
-                <li>Répétitions jusqu'à la maîtrise parfaite</li>
+                <li>Répétitions jusqu&apos;à la maîtrise parfaite</li>
               </ul>
               <div className="bg-peche p-4 rounded-lg mb-6">
                 <p className="font-semibold text-gris-perle">Tarifs :</p>
@@ -237,7 +237,7 @@ export default function CoursPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-gris-perle mb-6">Prêt à faire le premier pas ?</h2>
           <p className="text-xl text-gris-perle mb-8 max-w-2xl mx-auto">
-            Contactez-nous dès aujourd'hui pour réserver votre premier cours ou pour obtenir plus d'informations sur nos services.
+            Contactez-nous dès aujourd&apos;hui pour réserver votre premier cours ou pour obtenir plus d&apos;informations sur nos services.
           </p>
           <Link 
             href="/contact" 

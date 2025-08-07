@@ -57,7 +57,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-gris-perle mb-6">Contactez-nous</h1>
           <p className="text-xl text-gris-perle max-w-3xl mx-auto">
-            Vous avez des questions ou souhaitez réserver un cours ? N'hésitez pas à nous contacter, nous serons ravis de vous aider.
+            Vous avez des questions ou souhaitez réserver un cours ? N&apos;hésitez pas à nous contacter, nous serons ravis de vous aider.
           </p>
         </div>
       </section>
@@ -170,7 +170,7 @@ export default function ContactPage() {
                   
                   {formStatus.isError && (
                     <div className="p-4 bg-red-100 text-red-700 rounded-lg">
-                      Une erreur est survenue lors de l'envoi du message. Veuillez réessayer.
+                      Une erreur est survenue lors de l&apos;envoi du message. Veuillez réessayer.
                     </div>
                   )}
                 </form>
@@ -237,12 +237,12 @@ export default function ContactPage() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-xl font-semibold text-gris-perle mb-2">Combien de temps avant le mariage faut-il commencer les cours ?</h3>
               <p className="text-gris-perle">
-                Nous recommandons de commencer les cours au moins 3 mois avant votre mariage pour avoir suffisamment de temps pour apprendre et vous sentir à l'aise avec votre chorégraphie.
+                Nous recommandons de commencer les cours au moins 3 mois avant votre mariage pour avoir suffisamment de temps pour apprendre et vous sentir à l&apos;aise avec votre chorégraphie.
               </p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-semibold text-gris-perle mb-2">Je n'ai jamais dansé, est-ce un problème ?</h3>
+              <h3 className="text-xl font-semibold text-gris-perle mb-2">Je n&apos;ai jamais dansé, est-ce un problème ?</h3>
               <p className="text-gris-perle">
                 Pas du tout ! Nos cours sont adaptés à tous les niveaux, y compris les débutants complets. Nous vous guiderons pas à pas pour vous permettre de progresser à votre rythme.
               </p>
@@ -258,7 +258,7 @@ export default function ContactPage() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-xl font-semibold text-gris-perle mb-2">Proposez-vous des forfaits pour les mariés ?</h3>
               <p className="text-gris-perle">
-                Oui, nous proposons plusieurs forfaits adaptés aux besoins des futurs mariés. N'hésitez pas à nous contacter pour obtenir plus d'informations sur nos tarifs et nos offres.
+                Oui, nous proposons plusieurs forfaits adaptés aux besoins des futurs mariés. N&apos;hésitez pas à nous contacter pour obtenir plus d&apos;informations sur nos tarifs et nos offres.
               </p>
             </div>
           </div>

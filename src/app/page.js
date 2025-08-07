@@ -82,7 +82,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-semibold text-gris-ardoise mb-2">Cours en groupe mariage Bretagne</h3>
               <p className="text-gris-ardoise mb-4">
-                Rejoignez d'autres couples à Rennes dans une ambiance conviviale pour apprendre votre première danse de mariage. Cours collectifs en Bretagne.
+                Rejoignez d&apos;autres couples à Rennes dans une ambiance conviviale pour apprendre votre première danse de mariage. Cours collectifs en Bretagne.
               </p>
               <Link 
                 href="/cours#groupe" 
@@ -125,7 +125,7 @@ export default function Home() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-xl font-semibold text-gris-ardoise mb-3">Expertise locale en Bretagne</h3>
               <p className="text-gris-ardoise">
-                Nos professeurs de danse mariage à Rennes possèdent une expertise reconnue en Bretagne. Spécialisés dans l'enseignement de la première danse de mariage, ils accompagnent les couples depuis plus de 10 ans dans la région rennaise et en Ille-et-Vilaine.
+                Nos professeurs de danse mariage à Rennes possèdent une expertise reconnue en Bretagne. Spécialisés dans l&apos;enseignement de la première danse de mariage, ils accompagnent les couples depuis plus de 10 ans dans la région rennaise et en Ille-et-Vilaine.
               </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md">
@@ -175,13 +175,13 @@ export default function Home() {
       {/* Coverage Area Section */}
       <section className="w-full py-16 bg-blanc-perle">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center text-gris-ardoise mb-8">Notre zone d'intervention en Bretagne</h2>
+          <h2 className="text-3xl font-bold text-center text-gris-ardoise mb-8">Notre zone d&apos;intervention en Bretagne</h2>
           <div className="text-center max-w-4xl mx-auto">
             <p className="text-lg text-gris-ardoise mb-6">
-              Basés à Rennes, nous proposons nos cours de première danse mariage dans toute l'Ille-et-Vilaine et la Bretagne. Que vous organisiez votre mariage à Rennes, Saint-Malo, Fougères, Vitré ou dans les communes environnantes, nos professeurs de danse se déplacent pour vous offrir des cours personnalisés.
+              Basés à Rennes, nous proposons nos cours de première danse mariage dans toute l&apos;Ille-et-Vilaine et la Bretagne. Que vous organisiez votre mariage à Rennes, Saint-Malo, Fougères, Vitré ou dans les communes environnantes, nos professeurs de danse se déplacent pour vous offrir des cours personnalisés.
             </p>
             <p className="text-gris-ardoise">
-              <strong>Villes desservies :</strong> Rennes, Saint-Malo, Fougères, Vitré, Redon, Dinard, Cancale, Combourg, Dol-de-Bretagne, et toutes les communes d'Ille-et-Vilaine pour vos cours de première danse mariage en Bretagne.
+              <strong>Villes desservies :</strong> Rennes, Saint-Malo, Fougères, Vitré, Redon, Dinard, Cancale, Combourg, Dol-de-Bretagne, et toutes les communes d&apos;Ille-et-Vilaine pour vos cours de première danse mariage en Bretagne.
             </p>
           </div>
         </div>
@@ -195,7 +195,7 @@ export default function Home() {
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-xl font-semibold text-gris-ardoise mb-3">Combien de temps avant le mariage faut-il commencer les cours à Rennes ?</h3>
               <p className="text-gris-ardoise">
-                Nous recommandons de commencer vos cours de première danse mariage à Rennes au moins 2-3 mois avant votre mariage en Bretagne. Cela vous laisse suffisamment de temps pour apprendre, répéter et vous sentir à l'aise avec votre chorégraphie le jour J.
+                Nous recommandons de commencer vos cours de première danse mariage à Rennes au moins 2-3 mois avant votre mariage en Bretagne. Cela vous laisse suffisamment de temps pour apprendre, répéter et vous sentir à l&apos;aise avec votre chorégraphie le jour J.
               </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md">
@@ -205,9 +205,9 @@ export default function Home() {
               </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-semibold text-gris-ardoise mb-3">Faut-il avoir de l'expérience en danse pour apprendre sa première danse mariage ?</h3>
+              <h3 className="text-xl font-semibold text-gris-ardoise mb-3">Faut-il avoir de l&apos;expérience en danse pour apprendre sa première danse mariage ?</h3>
               <p className="text-gris-ardoise">
-                Absolument pas ! Nos cours de première danse mariage à Rennes sont spécialement conçus pour les débutants. Nos professeurs en Bretagne s'adaptent à votre niveau et vous guident pas à pas pour créer une belle chorégraphie, même sans expérience préalable.
+                Absolument pas ! Nos cours de première danse mariage à Rennes sont spécialement conçus pour les débutants. Nos professeurs en Bretagne s&apos;adaptent à votre niveau et vous guident pas à pas pour créer une belle chorégraphie, même sans expérience préalable.
               </p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md">
@@ -225,7 +225,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-gris-ardoise mb-6">Prêt à faire le premier pas ?</h2>
           <p className="text-xl text-gris-ardoise mb-8 max-w-2xl mx-auto">
-            Contactez-nous dès aujourd'hui pour réserver votre premier cours ou pour obtenir plus d'informations sur nos services.
+            Contactez-nous dès aujourd&apos;hui pour réserver votre premier cours ou pour obtenir plus d&apos;informations sur nos services.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Link 

@@ -13,7 +13,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-gris-perle mb-6">À propos de nous</h1>
           <p className="text-xl text-gris-perle max-w-3xl mx-auto">
-            Découvrez l'histoire de DanseTonMariage, notre passion pour la danse et notre engagement à créer des moments inoubliables pour votre mariage.
+            Découvrez l&apos;histoire de DanseTonMariage, notre passion pour la danse et notre engagement à créer des moments inoubliables pour votre mariage.
           </p>
         </div>
       </section>
@@ -35,13 +35,13 @@ export default function AboutPage() {
             <div className="md:w-1/2">
               <h2 className="text-3xl font-bold text-gris-perle mb-4">Notre histoire</h2>
               <p className="text-gris-perle mb-4">
-                DanseTonMariage est né d'une passion partagée pour la danse et d'une vision : aider les couples à vivre pleinement le moment magique de leur première danse de mariage.
+                DanseTonMariage est né d&apos;une passion partagée pour la danse et d&apos;une vision : aider les couples à vivre pleinement le moment magique de leur première danse de mariage.
               </p>
               <p className="text-gris-perle mb-4">
-                Fondée en 2020 par Eric et Clémentine, deux danseurs professionnels ayant plus de 15 ans d'expérience dans l'enseignement de la danse, notre école s'est rapidement imposée comme la référence pour les cours de danse spécialisés pour les mariages.
+                Fondée en 2020 par Eric et Clémentine, deux danseurs professionnels ayant plus de 15 ans d&apos;expérience dans l&apos;enseignement de la danse, notre école s&apos;est rapidement imposée comme la référence pour les cours de danse spécialisés pour les mariages.
               </p>
               <p className="text-gris-perle">
-                Notre approche unique combine technique, créativité et bienveillance pour vous permettre d'apprendre à votre rythme et de créer une chorégraphie qui vous ressemble.
+                Notre approche unique combine technique, créativité et bienveillance pour vous permettre d&apos;apprendre à votre rythme et de créer une chorégraphie qui vous ressemble.
               </p>
             </div>
           </div>
@@ -75,7 +75,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-semibold text-gris-perle mb-2">Personnalisation</h3>
               <p className="text-gris-perle">
-                Chaque couple est unique, c'est pourquoi nous adaptons nos cours à votre personnalité, vos préférences et votre niveau.
+                Chaque couple est unique, c&apos;est pourquoi nous adaptons nos cours à votre personnalité, vos préférences et votre niveau.
               </p>
             </div>
             
@@ -88,7 +88,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-semibold text-gris-perle mb-2">Excellence</h3>
               <p className="text-gris-perle">
-                Nous visons l'excellence dans tout ce que nous faisons, de la qualité de nos cours à l'accompagnement personnalisé de chaque couple.
+                Nous visons l&apos;excellence dans tout ce que nous faisons, de la qualité de nos cours à l&apos;accompagnement personnalisé de chaque couple.
               </p>
             </div>
           </div>
@@ -151,7 +151,7 @@ export default function AboutPage() {
                 Expertise reconnue
               </h3>
               <p className="text-gris-perle">
-                Notre équipe est composée de danseurs professionnels ayant une solide expérience dans l'enseignement et la chorégraphie pour les mariages.
+                Notre équipe est composée de danseurs professionnels ayant une solide expérience dans l&apos;enseignement et la chorégraphie pour les mariages.
               </p>
             </div>
             
