@@ -28,7 +28,7 @@ export default function AboutPage() {
                   src="/images/qrm facebook.png"
                   alt="Les fondateurs de DanseTonMariage"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  className="object-cover"
                 />
               </div>
             </div>
@@ -40,9 +40,17 @@ export default function AboutPage() {
               <p className="text-gris-perle mb-4">
                 Fondée en 2020 par Eric et Clémentine, deux danseurs professionnels ayant plus de 15 ans d&apos;expérience dans l&apos;enseignement de la danse, notre école s&apos;est rapidement imposée comme la référence pour les cours de danse spécialisés pour les mariages.
               </p>
-              <p className="text-gris-perle">
+              <p className="text-gris-perle mb-6">
                 Notre approche unique combine technique, créativité et bienveillance pour vous permettre d&apos;apprendre à votre rythme et de créer une chorégraphie qui vous ressemble.
               </p>
+              <a 
+                href="https://www.quericomambo.fr" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-block bg-peche text-gris-perle px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-300 shadow-md hover:shadow-lg"
+              >
+                Découvrir Quericomambo
+              </a>
             </div>
           </div>
         </div>
@@ -107,7 +115,7 @@ export default function AboutPage() {
                   src="/images/gem7.jpg"
                   alt="Marie, fondatrice et professeure de danse"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  className="object-cover"
                 />
               </div>
               <h3 className="text-xl font-semibold text-gris-perle mb-1">Marie Dupont</h3>
@@ -124,7 +132,7 @@ export default function AboutPage() {
                   src="/images/gem6.jpg"
                   alt="Pierre, fondateur et professeur de danse"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  className="object-cover"
                 />
               </div>
               <h3 className="text-xl font-semibold text-gris-perle mb-1">Pierre Martin</h3>
